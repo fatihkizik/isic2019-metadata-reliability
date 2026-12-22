@@ -1,0 +1,17 @@
+/generated/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
+.env.*
+*.zip
+*.pth
+*.pt
+*.npz
+*.npy
+*.jpg
+*.jpeg
+*.png
+*.pem
+*.key

@@ -1,0 +1,9 @@
+# Saved-artifact reporting, isolated Python 3.12 environment
+numpy==2.3.5
+matplotlib==3.11.2
+pillow==12.3.0
+pypdfium2==5.15.2
+ipython==9.19.1
+ipykernel==7.4.0
+nbclient==0.10.4
+nbformat==5.11.1

@@ -1,0 +1,2 @@
+device,probe_training_images,test_images_used,out_of_memory,median_training_batch_seconds,decode_preprocess_seconds_per_batch,planned_total_steps,overhead_multiplier,estimated_total_seconds,time_budget_seconds,passes_prespecified_time_cap
+Tesla T4,32,0,False,0.03972278999981427,0.9595232269994085,11772,1.3,15292.061345749305,7200,False

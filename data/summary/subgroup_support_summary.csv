@@ -1,0 +1,10 @@
+model,field,images,reported,suppressed,limited_BA
+I,sex,3493,3,0,0
+I,age_band,3493,6,0,0
+I,anatom_site_general,3493,6,3,2
+F,sex,3493,3,0,0
+F,age_band,3493,6,0,0
+F,anatom_site_general,3493,6,3,2
+M,sex,3493,3,0,0
+M,age_band,3493,6,0,0
+M,anatom_site_general,3493,6,3,2

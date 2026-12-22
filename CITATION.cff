@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this version of the aggregate reporting software when using these results. The repository documents the original ISIC data sources separately."
+title: "Reliability and Explainability in Multimodal Skin Lesion Classification"
+type: software
+authors:
+  - family-names: "Kizik"
+    given-names: "Fatih Ridvan"
+version: "1.0.0"
+repository-code: "https://github.com/fatihkizik/isic2019-metadata-reliability"
+abstract: "Aggregate reporting code and selected results from a retrospective eight-class ISIC 2019 study of metadata availability, probability calibration, selective prediction, explanation stability and inference time."
+keywords:
+  - dermoscopy
+  - multimodal classification
+  - missing metadata
+  - calibration
+  - selective prediction
+  - explainability
