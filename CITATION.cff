@@ -6,7 +6,7 @@ authors:
   - family-names: "Kizik"
     given-names: "Fatih Ridvan"
 version: "1.0.0"
-repository-code: "https://github.com/fatihkizik/isic2019-metadata-reliability"
+repository-code: "https://github.com/fatihkizik/Reliability-and-Explainability-in-Multimodal-Skin-Lesion-Classification"
 abstract: "Aggregate reporting code and selected results from a retrospective eight-class ISIC 2019 study of metadata availability, probability calibration, selective prediction, explanation stability and inference time."
 keywords:
   - dermoscopy

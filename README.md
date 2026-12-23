@@ -21,7 +21,7 @@ The [matched comparisons](figures/Matched.pdf) also show the **post hoc** image-
 
 ## Run from a clean copy
 
-Download the source ZIP for tag `v1.0.0` and extract it, or clone this repository and check out that tag. In a POSIX shell, open the directory containing this README. Use CPython 3.12, pip and a fresh environment outside the project. No GPU, ISIC download, model weights, account or cloud notebook is required. Package installation requires a package index or compatible wheel cache.
+Download and extract the [source ZIP](https://github.com/fatihkizik/Reliability-and-Explainability-in-Multimodal-Skin-Lesion-Classification/archive/refs/tags/v1.0.0.zip) for [release v1.0.0](https://github.com/fatihkizik/Reliability-and-Explainability-in-Multimodal-Skin-Lesion-Classification/releases/tag/v1.0.0), or clone [the repository](https://github.com/fatihkizik/Reliability-and-Explainability-in-Multimodal-Skin-Lesion-Classification) and check out that tag. In a POSIX shell, open the directory containing this README. Use CPython 3.12, pip and a fresh environment outside the project. No GPU, ISIC download, model weights, account or cloud notebook is required. Package installation requires a package index or compatible wheel cache.
 
 ```sh
 python3.12 -B verify.py --strict
